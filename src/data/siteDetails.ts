@@ -1,9 +1,9 @@
 export const siteDetails = {
     siteName: 'Promax',
-    siteUrl: 'https://finwise-omega.vercel.app/',
+    siteUrl: 'https://promax.tr/',
     metadata: {
-        title: 'Finwise - Next.js and Tailwind CSS Landing Page Template',
-        description: 'Finwise empowers businesses with cutting-edge technology solutions to drive success and efficiency.',
+        title: 'Promax - Next.js and Tailwind CSS Landing Page Template',
+        description: 'Promax empowers businesses with cutting-edge technology solutions to drive success and efficiency.',
     },
     language: 'en-us',
     locale: 'en-US',
