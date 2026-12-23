@@ -2,15 +2,15 @@ import { IMenuItem } from "@/types";
 
 export const menuItems: IMenuItem[] = [
     {
-        text: "Features",
+        text: "Özellikler",
         url: "#features"
     },
     {
-        text: "Pricing",
+        text: "Fiyatlandırma",
         url: "#pricing"
     },
     {
-        text: "Testimonials",
+        text: "Müşteri Yorumları",
         url: "#testimonials"
     }
 ];
