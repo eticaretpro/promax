@@ -52,3 +52,15 @@ h1, h2, h3, h4, h5, h6 {
 .benefit-section:last-of-type > div {
   @apply mb-10;
 }
+
+.gap-2 {
+  gap: .2rem;
+}
+
+.w-7 {
+  width: 2rem;
+}
+
+.h-7 {
+  height: 2rem;
+}
